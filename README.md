@@ -1,130 +1,47 @@
-# Hey, I'm Azees Rahman 👋
+Azees Rahman
 
-### 💻 IT Engineering Student · 🌐 Developer · 🐧 Linux Enthusiast
+Hi! I'm Azees, a third-year Information Technology student at Ultra College of Engineering, Madurai.
 
-I'm an IT engineering student who enjoys building things, experimenting with technology, and learning how stuff works under the hood.
+I'm interested in programming, web development, and exploring how technology works. I enjoy learning new things, experimenting with different tools, and building projects along the way.
 
-Currently exploring **web development, programming, Linux, and software development**.
+About Me
 
----
+- 🎓 Third-year IT Engineering student
+- 💻 Interested in web and software development
+- 🌱 Currently learning JavaScript and improving my programming skills
+- 🔧 Enjoy experimenting with technology and open-source tools
 
-## 🚀 About Me
+Tech Stack
 
-* 🎓 IT Engineering Student
-* 🐧 Exploring **Linux & open-source software**
-* 💻 Interested in **Software Development**
-* 🎮 Gaming enthusiast
-* 🧠 Always learning something new
+Languages & Web
 
----
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## 🛠️ Tech Stack
+Tools & Platforms
 
-### Languages & Web
+"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+"Linux" (https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+Projects
 
-### Tools & Platforms
+- Personal Portfolio – A website built using HTML, CSS, and JavaScript.
+- Linux Experiments – Exploring Linux, customization, and open-source tools.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
----
-
-## 🌱 Currently Learning
-
-```text
-Web Development
-├── HTML
-├── CSS
-├── JavaScript
-└── Building real projects
-
-Programming
-├── Problem Solving
-├── Object-Oriented Programming
-└── Software Development
-
-Linux
-├── Arch Linux
-├── System Customization
-└── Open Source
-```
-
----
-
-## 📌 Featured Projects
-
-> More projects coming as I keep building and learning.
-
-### 🌐 Personal Portfolio
-
-My personal portfolio website built while learning web development.
-
-**Tech:** HTML · CSS · JavaScript
-
----
-
-### 🐧 Linux Experiments
-
-Exploring Linux, system customization, desktop environments, and different open-source tools.
-
-**Tech:** Linux · Bash · Git
-
-
----
-
-## 📊 GitHub Stats
+GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Azeesrahman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07070b" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azeesrahman&layout=compact&theme=tokyonight&hide_border=true&bg_color=07070b" height="165">
-</p>
+</p>Connect With Me
 
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake">
-</p>
-
----
-
-## 🎯 Goals
-
-* [ ] Become a better software developer
-* [ ] Build more real-world projects
-* [ ] Improve my JavaScript skills
-* [ ] Learn more about Linux
-* [ ] Contribute to open-source projects
-* [ ] Build projects I'm genuinely proud of
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-
-<a href="mailto:azees3626@gmail.com">
-  <img src="https://img.shields.io/badge/Email-azees3626%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://www.instagram.com/mr.introvert_aze/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-@mr.introvert__aze-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
-</p>
+- Email: "azees3626@gmail.com" (mailto:azees3626@gmail.com)
+- Instagram: "@mr.introvert_aze" (https://www.instagram.com/mr.introvert_aze/)
 
 ---
 
 <p align="center">
-  <i>Learning. Building. Breaking things. Fixing them. 🚀</i>
-</p>
-
-<p align="center">
-  <b>Thanks for visiting my profile!</b>
+  <i>Learning, building, and improving one project at a time.</i>
 </p>
